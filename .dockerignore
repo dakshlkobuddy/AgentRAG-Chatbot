@@ -1,0 +1,42 @@
+# =========================
+# Python cache & temp files
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# =========================
+# Databases (local only)
+# =========================
+*.db
+*.sqlite3
+
+# =========================
+# Vector store (do NOT bake into image)
+# =========================
+doc_vector_store/
+
+# =========================
+# Environment & secrets
+# =========================
+.env
+
+# =========================
+# OS & editor files
+# =========================
+.DS_Store
+
+# =========================
+# Virtual environments
+# =========================
+venv
+.venv
+
+# =========================
+# ❗❗ IMPORTANT FIX ❗❗
+# DO NOT IGNORE PDFs ANYMORE
+# (Your RAG depends on these)
+# =========================
+# *.pdf   ❌ REMOVED

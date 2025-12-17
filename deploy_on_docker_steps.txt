@@ -1,5 +1,4 @@
-
-Build docker image:
+Build Docker Image:
 
 docker build -t astrarag-chatbot:latest .
 
@@ -11,11 +10,10 @@ detached mode:
 docker run -d -p 8000:8000 -p 8501:8501 -e GROQ_API_KEY=your_groq_api_key astrarag-chatbot:latest
 
 
-
-stop continer:
+Stop Container:
 docker stop container_id
 
-strat a stopped container:
+Strat a Stopped Container:
 docker start container_id
 
 
@@ -24,3 +22,6 @@ docker rm container_id
 
 delete an image
 docker rmi image_id
+
+Extra Commands
+docker images # Tocheck what are the images in the docker
